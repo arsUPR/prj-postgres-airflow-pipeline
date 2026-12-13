@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Airflow
+logs/
+airflow-*.log
+airflow-*.pid
+airflow.cfg
+airflow.db
+
+# Данные проекта
+data/
+
+# Секреты и локальная конфигурация
+.env
+.env.local
+
+# Система
+.DS_Store
+Thumbs.db
